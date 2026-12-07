@@ -1,0 +1,5 @@
+roll_no,name,age,branch,subject,marks,attendance,study_hours
+101,Khushi,19,CSE,Python,90.0,95.0,2.0
+102,Vidhi,19,CSE,Python,88.0,90.0,1.0
+103,Chhaya,18,CSE,Python,87.0,89.0,1.0
+100,Diya,18,AI/ML,maths,97.0,95.0,5.0

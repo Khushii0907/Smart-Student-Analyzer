@@ -1,0 +1,7 @@
+SMART STUDENT PERFORMANCE INSIGHTS
+-----------------------------------
+Class Average Marks: 88.33
+Standard Deviation: 1.25
+Strongest Subject: Python
+Weakest Subject: Python
+Students below 75% attendance: 0
